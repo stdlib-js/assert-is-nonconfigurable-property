@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-01)
+## Unreleased (2026-12-19)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`9844756`](https://github.com/stdlib-js/stdlib/commit/9844756d5e8572d28ff2adc62f1afd34b55715aa) - resolve example lint errors [(#17651)](https://github.com/stdlib-js/stdlib/pull/17651)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17650](https://github.com/stdlib-js/stdlib/issues/17650)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`9844756`](https://github.com/stdlib-js/stdlib/commit/9844756d5e8572d28ff2adc62f1afd34b55715aa) - **fix:** resolve example lint errors [(#17651)](https://github.com/stdlib-js/stdlib/pull/17651) _(by Dhruv Sengar, Athan Reines)_
 -   [`a6af2c8`](https://github.com/stdlib-js/stdlib/commit/a6af2c8b1c99e1c5b9ed43411af53ce4d6d42464) - **bench:** replace `new Array(100)` with `zeros(100, 'generic')` in `assert/is-*-property` benchmarks [(#12010)](https://github.com/stdlib-js/stdlib/pull/12010) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,8 +47,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Athan Reines
+-   Dhruv Sengar
 -   Philipp Burckhardt
 
 </section>
